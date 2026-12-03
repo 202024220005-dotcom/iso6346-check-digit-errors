@@ -6,9 +6,9 @@ Material suplementar do artigo *Fundamentos matemáticos da codificação de con
 
 ## Autores
 
-- Mateus Mendes Magela — Instituto Federal do Espírito Santo (Ifes)
-- Pedro Paulo Zucarato — Instituto Federal do Espírito Santo (Ifes)
-- Erivelto Fioresi de Sousa
+- Mateus Mendes Magela — Instituto Federal do Espírito Santo (Ifes) — [ORCID 0000-0003-1834-5720](https://orcid.org/0000-0003-1834-5720)
+- Pedro Paulo Zucarato — Instituto Federal do Espírito Santo (Ifes) — [ORCID 0009-0008-3031-4920](https://orcid.org/0009-0008-3031-4920)
+- Erivelto Fioresi de Sousa — Instituto Federal do Espírito Santo (Ifes) — [ORCID 0000-0002-0470-1926](https://orcid.org/0000-0002-0470-1926)
 
 ## Como executar
 
