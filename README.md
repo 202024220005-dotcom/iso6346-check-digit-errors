@@ -4,6 +4,12 @@ Script em Python que verifica, de forma exaustiva, quais erros de registro o dí
 
 Material suplementar do artigo *Fundamentos matemáticos da codificação de contêineres e implicações para a operação portuária* (em avaliação).
 
+## Autores
+
+- Mateus Mendes Magela — Instituto Federal do Espírito Santo (Ifes)
+- Pedro Paulo Zucarato — Instituto Federal do Espírito Santo (Ifes)
+- Erivelto Fioresi de Sousa
+
 ## Como executar
 
 Requer apenas Python 3, sem bibliotecas externas:
