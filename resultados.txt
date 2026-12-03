@@ -1,0 +1,9 @@
+Substituição de um algarismo: 540 casos, 0 não detectados
+Transposição adjacente: 450 casos, 0 não detectados
+Substituição de letras: 325 pares, 22 não detectados: [('A', 'K'), ('A', 'U'), ('B', 'L'), ('B', 'V'), ('C', 'M'), ('C', 'W'), ('D', 'N'), ('D', 'X'), ('E', 'O'), ('E', 'Y'), ('F', 'P'), ('F', 'Z'), ('G', 'Q'), ('H', 'R'), ('I', 'S'), ('J', 'T'), ('K', 'U'), ('L', 'V'), ('M', 'W'), ('N', 'X'), ('O', 'Y'), ('P', 'Z')]
+Troca de pares 5-6 / 9-10: 9900 casos, 810 não detectados (8.2%)
+CFMU511704 -> dígito de controle 8
+MRKU953040 -> dígito de controle 6
+MRUU953040 -> dígito de controle 6
+SUDU307007 -> dígito de controle 9
+SUDU077030 -> dígito de controle 9
